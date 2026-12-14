@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "Sigma99.aternos.me",
-    "port": 31564,
+    "ip": "",
+    "port": ,
     "version": "",
     "try-creative": false
   },
